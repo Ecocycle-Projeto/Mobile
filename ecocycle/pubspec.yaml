@@ -1,0 +1,24 @@
+name: ecocycle
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  url_launcher: ^6.1.11
+
+dev_dependencies:
+  email_validator: '^2.1.17'
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - imagens/reciclageicon.png
